@@ -87,6 +87,111 @@ window.PESQUEIRO_SLUGS = [
 
 window.PRODUCTS = [
   {
+    "id": 92,
+    "slug": "pincho-jig-de-treino",
+    "skuVariants": [
+      {
+        "opts": [
+          "12g",
+          "Laranja/Amarelo"
+        ],
+        "sku": "62091245",
+        "price": 13.8
+      },
+      {
+        "opts": [
+          "12g",
+          "Rosa/Vermelho"
+        ],
+        "sku": "62091246",
+        "price": 13.8
+      },
+      {
+        "opts": [
+          "12g",
+          "Verde/Amarelo"
+        ],
+        "sku": "62091247",
+        "price": 13.8
+      },
+      {
+        "opts": [
+          "16g",
+          "Laranja/Amarelo"
+        ],
+        "sku": "62091645",
+        "price": 13.8
+      },
+      {
+        "opts": [
+          "16g",
+          "Rosa/Vermelho"
+        ],
+        "sku": "62091646",
+        "price": 13.8
+      },
+      {
+        "opts": [
+          "16g",
+          "Verde/Amarelo"
+        ],
+        "sku": "62091647",
+        "price": 13.8
+      }
+    ],
+    "category": "Acessórios",
+    "name": "Pincho Jig de Treino",
+    "price": "R$ 13,80",
+    "img": "assets/img/shopify/pincho-laranja-amarelo.jpg",
+    "link": "https://chumbadas.com.br/products/pincho-jig-de-treino?utm_source=copyToPasteBoard&utm_medium=product-links&utm_content=web",
+    "vars": [
+      [
+        "12g",
+        "R$ 13,80"
+      ],
+      [
+        "16g",
+        "R$ 13,80"
+      ]
+    ],
+    "swatches": [
+      [
+        "Laranja/Amarelo",
+        "linear-gradient(135deg,#f97316 50%,#facc15 50%)"
+      ],
+      [
+        "Rosa/Vermelho",
+        "linear-gradient(135deg,#ec4899 50%,#dc2626 50%)"
+      ],
+      [
+        "Verde/Amarelo",
+        "linear-gradient(135deg,#22c55e 50%,#facc15 50%)"
+      ]
+    ],
+    "colorImages": {
+      "Laranja/Amarelo": "assets/img/shopify/pincho-laranja-amarelo.jpg",
+      "Rosa/Vermelho": "assets/img/shopify/pincho-rosa-vermelho.jpg",
+      "Verde/Amarelo": "assets/img/shopify/pincho-verde-amarelo.jpg"
+    },
+    "description": "<p><b>PINCHO JIG DE TREINO — CHUMBADA OFICIAL</b></p><p>A precisão da próxima pescaria começa no treino de hoje.</p><p>O Pincho Jig de Treino foi desenvolvido para quem deseja aprimorar os arremessos e ganhar mais domínio do equipamento. Uma maneira prática de treinar a pontaria, controlar a distância e aperfeiçoar o momento de soltar a linha, mesmo fora da pescaria.</p><p>Com corpo de chumbo, olhal para fixação e saia de borracha, permite praticar sem utilizar uma isca com anzol. As cores vivas ajudam a visualizar o acessório durante o lançamento e identificar onde ele caiu.</p><p>Monte seus alvos, varie as distâncias e acompanhe sua evolução. Com a carretilha, aproveite também para praticar o controle do carretel com o polegar e conhecer melhor a regulagem dos freios.</p><p>Indicado tanto para quem está começando quanto para pescadores experientes que desejam refinar a técnica e tornar seus arremessos mais consistentes.</p><p>• Pesos disponíveis: 12 g e 16 g.<br>• Três cores predominantes: verde, laranja e rosa.<br>• Corpo de chumbo com olhal e saia de borracha.<br>• Sem anzol, desenvolvido para treinamento de arremesso.</p><p>Utilize um peso compatível com a capacidade de arremesso da sua vara e treine em uma área livre de pessoas e obstáculos.</p><p>Escolha o alvo. Repita o movimento. Aprimore sua precisão.</p><p>Chumbada Oficial — feito por pescador, para pescador.</p>",
+    "images": [
+      "assets/img/shopify/pincho-laranja-amarelo.jpg",
+      "assets/img/shopify/pincho-laranja-amarelo-uso.jpg",
+      "assets/img/shopify/pincho-rosa-vermelho.jpg",
+      "assets/img/shopify/pincho-rosa-vermelho-uso.jpg",
+      "assets/img/shopify/pincho-verde-amarelo.jpg",
+      "assets/img/shopify/pincho-verde-amarelo-uso.jpg"
+    ],
+    "video": "",
+    "specs": {
+      "Pesos": "12 g e 16 g",
+      "Cores": "Laranja/Amarelo, Rosa/Vermelho e Verde/Amarelo",
+      "Composição": "Corpo de chumbo com olhal e saia de borracha",
+      "Uso": "Treino de arremesso (sem anzol)"
+    },
+    "section": "Lançamentos"
+  },
+  {
     "id": 91,
     "slug": "tripe-para-secretaria",
     "notice": "Atenção: a Secretária NÃO acompanha o produto. Ela e os demais acessórios das fotos são vendidos separadamente.",

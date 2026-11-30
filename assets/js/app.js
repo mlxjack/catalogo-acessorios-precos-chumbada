@@ -217,8 +217,8 @@ function imageMatchesText(imgSrc, text) {
   const parts = imgSrc.split('/');
   const filename = parts[parts.length - 1];
   const normFile = normalizeText(filename);
-  const normalizedText = normalizeText(text).replace(/\s+/g, '-');
-  const normalizedTextNoSpace = normalizeText(text).replace(/\s+/g, '');
+  const normalizedText = normalizeText(text).replace(/[\s/]+/g, '-');
+  const normalizedTextNoSpace = normalizeText(text).replace(/[\s/]+/g, '');
   // Rótulos curtos (P, M, G, GG...) só casam como palavra inteira do nome do
   // arquivo; senão o "p" de ".jpg" ou o "m" de qualquer nome casaria com tudo.
   if (normalizedTextNoSpace.length < 3) {
