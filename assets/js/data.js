@@ -4088,7 +4088,7 @@ window.PRODUCTS = [
   {
     "id": 50,
     "slug": "alicate-de-pesca",
-    "skuVariants": [{"opts": ["Amarelo Neon", "Amarelo Neon"], "sku": "70020706", "price": 6.9}, {"opts": ["Glow (brilha no escuro)", "Glow (brilha no escuro)"], "sku": "70020815", "price": 7.9}, {"opts": ["Laranja", "Laranja"], "sku": "PA10430", "price": 6.9}, {"opts": ["Preto", "Preto"], "sku": "PA10436", "price": 6.9}],
+    "skuVariants": [{"opts": ["Amarelo Neon", "Amarelo Neon"], "sku": "70020706", "price": 6.9}, {"opts": ["Glow (brilha no escuro)", "Glow (brilha no escuro)"], "sku": "70020815", "price": 7.9}, {"opts": ["Laranja", "Laranja"], "sku": "PA10430", "price": 6.9}],
     "category": "Acessórios",
     "name": "Alicate de Pesca",
     "price": "a partir de R$ 6,90",
@@ -4106,10 +4106,6 @@ window.PRODUCTS = [
       [
         "Laranja",
         "R$ 6,90"
-      ],
-      [
-        "Preto",
-        "R$ 6,90"
       ]
     ],
     "swatches": [
@@ -4124,16 +4120,11 @@ window.PRODUCTS = [
       [
         "Laranja",
         ""
-      ],
-      [
-        "Preto",
-        ""
       ]
     ],
     "description": "<p>Conheça o Alicate de Pesca da Chumbada Oficial!<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Amantes da pesca, a espera acabou! Apresentamos a vocês o nosso lançamento incrível: o Alicate de Pesca Chumbada. Prepare-se para uma experiência de pesca mais segura e eficiente do que nunca!<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Detalhes que Fazem a Diferença: <br data-mce-fragment=\"1\">Feito com um material especial e resistente, o alicate é sua ferramenta confiável para lidar com iscas que possuem garateias. Chega de arriscar suas mãos! Com o nosso alicate, você estará sempre no controle, mesmo quando o peixe decidir dar uma balançada no momento de segura-lo ainda com isca.<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Design Inteligente e Eficaz:<br data-mce-fragment=\"1\">O alicate possui um design inteligente, permitindo que você remova facilmente as garateias da isca de forma precisa e sem machucar o peixe. Sua cor laranja vibrante não é apenas estilosa, mas também garante visibilidade mesmo nas condições mais desafiadoras à beira da água.<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Não Deixe a Emoção se Transformar em Risco:<br data-mce-fragment=\"1\">Nós entendemos que a emoção de pegar um peixe pode ser irresistível, mas sua segurança é primordial. Com o nosso alicate, você estará protegido contra acidentes desagradáveis com garateias pontiagudas. É hora de aproveitar cada captura sem preocupações!<br data-mce-fragment=\"1\"><br data-mce-fragment=\"1\">Não deixe esse lançamento escapar das suas mãos. Eleve suas aventuras de pesca a um novo patamar com o Alicate de Pesca Chumbada Oficial. <br data-mce-fragment=\"1\"></p>",
     "images": [
       "assets/img/shopify/alicate-capa.png",
-      "assets/img/shopify/alicate-preto_7d4da7e6-4416-46b1-9694-3074e87501cc.png",
       "assets/img/shopify/alicate2.png",
       "assets/img/shopify/alicate.jpg",
       "assets/img/shopify/alicate_glow.jpg"

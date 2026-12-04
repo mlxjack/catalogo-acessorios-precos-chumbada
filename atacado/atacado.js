@@ -40,7 +40,6 @@
     '70020706': [6.9, 196.65, 641.7, 5865], // Alicate de Pesca - Amarelo Neon; Amarelo Neon
     '70020815': [7.9, 225.15, 734.7, 6715], // Alicate de Pesca - Glow (brilha no escuro); Glow (brilha no escuro)
     'PA10430': [6.9, 196.65, 641.7, 5865], // Alicate de Pesca - Laranja; Laranja
-    'PA10436': [6.9, 196.65, 641.7, 5865], // Alicate de Pesca - Preto; Preto
     'PA12125': [17.9, 510.15, 1664.7, 15215], // Amarra Vara Velcro
     'PA12929': [19.9, 567.15, 1850.7, 16915], // Apoio para Barco com Elástico
     'PA10234': [1.5, 42.75, 139.5, 1275], // Carretel para Chicotes - Amarelo
