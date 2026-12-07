@@ -657,6 +657,7 @@ function renderGrid() {
         <div class="product-card-media">
           ${window.BN_ACC ? window.BN_ACC.ribbon(p) : ''}
           ${window.ATACADO ? window.ATACADO.ribbon(p) : ''}
+          ${window.QUEIMA_ACC ? window.QUEIMA_ACC.ribbon(p) : ''}
           ${p.video || (p.videos && p.videos.length) ? `<span class="video-badge">
             <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" style="margin-right: 4px; vertical-align: middle;">
               <path d="M8 5v14l11-7z"/>
@@ -1034,6 +1035,7 @@ function renderProductDetail(p) {
   initDetailSelectors(p);
   if (window.BN_ACC) window.BN_ACC.afterDetail(p);
   if (window.ATACADO) window.ATACADO.afterDetail(p);
+  if (window.QUEIMA_ACC) window.QUEIMA_ACC.afterDetail(p);
   const bz = document.getElementById('banner-zoom');
   if (bz && window.Motion) bz.addEventListener('click', () => window.Motion.lightbox(`assets/img/banners/${p.slug}.webp`, `Banner ${p.name}`));
 }
@@ -1267,14 +1269,17 @@ function initDetailSelectors(p) {
       const varLabel = p.vars && p.vars[varIndex] ? p.vars[varIndex][0] : '';
       const priceStr = (p.vars && p.vars[varIndex] && p.vars[varIndex][1]) ? p.vars[varIndex][1] : p.price;
       const entry = bnOff ? null : findSkuEntry(p, colorName, varLabel);
-      const basePrice = entry && entry.price > 0 ? entry.price : parsePriceBRL(priceStr);
+      // Queima de Estoque: manda o preco da queima, igual ao exibido na pagina
+      const queima = entry && window.QUEIMA_ACC ? window.QUEIMA_ACC.row(entry.sku) : null;
+      const basePrice = queima ? queima[0] : (entry && entry.price > 0 ? entry.price : parsePriceBRL(priceStr));
       if (!basePrice) return;
       // Black November: manda o preco com desconto, igual ao exibido na pagina
       const bnPct = window.BN_ACC && window.BN_ACC.effectivePct ? window.BN_ACC.effectivePct(p) : 0;
-      const unitPrice = bnPct ? Math.round(basePrice * (100 - bnPct)) / 100 : basePrice;
+      const unitPrice = bnPct && !queima ? Math.round(basePrice * (100 - bnPct)) / 100 : basePrice;
       const variantParts = [];
       if (colorName) variantParts.push((bnOff ? window.BN_ACC.fieldLabel(p) : 'Cor') + ': ' + colorName);
       if (varLabel && !(colorName && normalizeText(varLabel).trim() === normalizeText(colorName).trim())) variantParts.push(varLabel);
+      if (queima) variantParts.push('Queima de Estoque');
       window.MinhaSelecao.addItem({
         catalog: 'acessorios',
         productId: String(p.id),
