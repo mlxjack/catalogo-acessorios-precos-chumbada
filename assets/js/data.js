@@ -1447,6 +1447,12 @@ window.PRODUCTS = [
           "Roxo Metálico"
         ],
         "sku": "'134110102"
+      },
+      {
+        "opts": [
+          "Laranja Metálico"
+        ],
+        "sku": "'13410104"
       }
     ],
     "category": "Montagem",
@@ -1462,12 +1468,17 @@ window.PRODUCTS = [
       [
         "Roxo Metálico",
         "R$ 150,00"
+      ],
+      [
+        "Laranja Metálico",
+        "R$ 150,00"
       ]
     ],
     "description": "<p>o KIT ENROLADOR é composto por 6 peças em alumínio:</p>\n<p>-Adaptador de mandril eixo 9mm</p>\n<p>-Parafuso especial 150mm</p>\n<p>-Parafuso especial 100mm</p>\n<p>-Calço 35mm</p>\n<p>-Calço Cônico 15mm</p>\n<p>-Trava para carretel 35mm</p>\n<p>O KIT ENROLADOR facilita a troca de linhas, a limpeza de linhas quando existe necessidade e o próprio preenchimento inicial do carretel. O mesmo foi desenvolvido para conseguir trabalhar com a maioria dos carretéis existentes no mercado, foi analisado os carretéis menores e os maiores padrões conforme Norma NBR 5314 ABNT. As distâncias que o KIT permite trabalhar entre as flanges são: distância mínima 10mm e distância máxima 125mm.</p>\n<p>O KIT ENROLADOR deve ser usado com cautela, existe o <a href=\"https://www.youtube.com/watch?v=JDEGXTCaCWc&amp;t=455s\" target=\"_blank\" title=\"Kit Enrolador\" rel=\"noopener noreferrer\">vídeo</a> explicativo mostrando os principais cuidados a serem tomados: O uso do KIT depende de uma parafusadeira, a mesma deve ter freio instantâneo pois assim qualquer problema o usuário solta o dedo e o sistema para de enrolar, controle de torque possibilitando o uso no menos torque possível e regulagem de velocidade instantânea no gatilho.</p>",
     "images": [
       "assets/img/shopify/kit_enrolador.jpg",
-      "assets/img/shopify/kit-enrolador-natural.png"
+      "assets/img/shopify/kit-enrolador-natural.png",
+      "assets/img/shopify/kit-enrolador-laranja-metalico.png"
     ],
     "video": "https://www.youtube.com/watch?v=JDEGXTCaCWc&t=455s",
     "specs": {
@@ -2682,7 +2693,7 @@ window.PRODUCTS = [
   {
     "id": 16,
     "slug": "copo-para-carretel-g",
-    "skuVariants": [{"opts": ["Laranja"], "sku": "PA10323", "price": 5}, {"opts": ["Roxo"], "sku": "PA10322", "price": 5}, {"opts": ["Rosa"], "sku": "PA10321", "price": 5}],
+    "skuVariants": [{"opts": ["Laranja"], "sku": "PA10323", "price": 5}, {"opts": ["Roxo"], "sku": "PA10322", "price": 5}, {"opts": ["Rosa"], "sku": "PA10321", "price": 5}, {"opts": ["Azul"], "sku": "PA10325", "price": 5}],
     "category": "Organização",
     "name": "Copo para Carretel G",
     "price": "R$ 5,00",
@@ -2700,6 +2711,10 @@ window.PRODUCTS = [
       [
         "Rosa",
         "#ec4899"
+      ],
+      [
+        "Azul",
+        "#2563eb"
       ]
     ],
     "description": "<p>O Copo para guardar chicotes da Chumbada está disponível em várias cores, o que permite que você escolha a que mais combina com o seu estilo, personalidade e claro organizado por cor se for o caso. Além disso, é um acessório resistente e durável, que protege seus chicotes de possíveis danos e ajuda a prolongar sua vida útil.</p>\n<p>Este copo foi desenvolvido exatamente para comportar 5 Carretéis para Chicotes, em cada carretel 5 chicotes portanto em um copo desses é possível levar 25 chicotes, dividindo em Beira, Meia Água, Fundo ou de qualquer outra forma que preferir.</p>\n<p>Com esse produto, você pode organizar seus chicotes de forma prática e fácil, garantindo que eles estejam sempre prontos para serem utilizados. Não perca mais tempo procurando seus chicotes no fundo da bolsa ou caixa de pesca. Adquira agora o Copo para guardar chicotes da Chumbada e tenha um acessório de pesca de alta qualidade em suas mãos.</p>",
@@ -2711,7 +2726,8 @@ window.PRODUCTS = [
       "assets/img/shopify/copo-cinza.png",
       "assets/img/shopify/copo-laranja.png",
       "assets/img/shopify/copo-rosa.png",
-      "assets/img/shopify/copo-roxo.png"
+      "assets/img/shopify/copo-roxo.png",
+      "assets/img/shopify/copo-azul.png"
     ],
     "video": "assets/video/shopify/a8fd4c77c94e42d5a9254dda44a98f4a.mp4",
     "specs": {
@@ -3491,7 +3507,7 @@ window.PRODUCTS = [
   {
     "id": 12,
     "slug": "carretel-para-chicotes",
-    "skuVariants": [{"opts": ["Amarelo"], "sku": "PA10234"}, {"opts": ["Azul"], "sku": "PA10224"}, {"opts": ["Laranja"], "sku": "PA10235"}, {"opts": ["Preto"], "sku": "PA10239"}],
+    "skuVariants": [{"opts": ["Amarelo"], "sku": "PA10234"}, {"opts": ["Azul"], "sku": "PA10224"}, {"opts": ["Laranja"], "sku": "PA10235"}, {"opts": ["Preto"], "sku": "PA10239"}, {"opts": ["Rosa"], "sku": "PA10238"}, {"opts": ["Vermelho"], "sku": "PA10381"}, {"opts": ["Cristal"], "sku": "PA11297"}, {"opts": ["Verde"], "sku": "PA11653"}],
     "category": "Acessórios",
     "name": "Carretel para Chicotes",
     "price": "R$ 1,50",
@@ -3513,6 +3529,22 @@ window.PRODUCTS = [
       [
         "Preto",
         "#111827"
+      ],
+      [
+        "Rosa",
+        "#ec4899"
+      ],
+      [
+        "Vermelho",
+        "#dc2626"
+      ],
+      [
+        "Cristal",
+        "rgba(255,255,255,0.4)"
+      ],
+      [
+        "Verde",
+        "#16a34a"
       ]
     ],
     "description": "<span>Carretel para Chicotes de pesca, diâmetro da passagem onde o chicote será enrolado 5cm. O Carretel da Chumbada facilita o armazenamento e organização dos chicotes de pesca, </span><span>além da possibilidade de</span><span> levar o chicote montado com a pernada, pois o mesmo conta com apoios para os mesmos.</span><br><br><p>💡 <strong>Dica Chumbada:</strong> Leve também o <strong>Copo Organizador G</strong> para guardar e transportar seus carretéis com muito mais segurança e organização!</p>",
@@ -3522,7 +3554,11 @@ window.PRODUCTS = [
       "assets/img/shopify/Carretel-amarelo-frente_8238485b-7928-46cd-83ee-91b9d298dfe8.png",
       "assets/img/shopify/Carretel-azul-frente_3356c20b-210c-4372-900d-ad9cae12258a.png",
       "assets/img/shopify/Carretel-laranja-Frente_e3d550e4-a8e3-434d-90b6-5dfd12b33264.png",
-      "assets/img/shopify/Carretel-preto-Frente_71df2736-149a-4fec-916d-263c57806e66.png"
+      "assets/img/shopify/Carretel-preto-Frente_71df2736-149a-4fec-916d-263c57806e66.png",
+      "assets/img/shopify/Carretel-rosaFrente_21042522-dfd5-4fc1-9689-c9b701c7e778.png",
+      "assets/img/shopify/Carretel-vermelho-costas_42cae8eb-f803-41d4-a2c9-9aaa3067f555.png",
+      "assets/img/shopify/carretel-cristal-frente.jpg",
+      "assets/img/shopify/Carretel-verde-frente.png"
     ],
     "video": "assets/video/shopify/392e00e1e2d94279b68674b6aa8e6ce6.mp4",
     "specs": {
@@ -3655,7 +3691,7 @@ window.PRODUCTS = [
   {
     "id": 17,
     "slug": "elastricot-150m",
-    "skuVariants": [{"opts": ["Fino"], "sku": "PA0018"}, {"opts": ["Extra Fino"], "sku": "PA0019"}],
+    "skuVariants": [{"opts": ["Fino"], "sku": "PA0018"}, {"opts": ["Extra Fino"], "sku": "PA0019"}, {"opts": ["Extra Fino 100m"], "sku": "PA0017", "price": 1.99}],
     "category": "Acessórios",
     "name": "Elastricot 150m",
     "price": "R$ 2,30",
@@ -3663,7 +3699,11 @@ window.PRODUCTS = [
     "link": "https://chumbadas.com.br/products/elastricot?utm_source=copyToPasteBoard&utm_medium=product-links&utm_content=web",
     "vars": [
       ["Fino", "R$ 2,30"],
-      ["Extra Fino", "R$ 2,30"]
+      ["Extra Fino", "R$ 2,30"],
+      [
+        "Extra Fino 100m",
+        "R$ 1,99"
+      ]
     ],
     "description": "<p>O elastricot é uma linha elástica muito fina utilizada nas pescarias para fixar melhor a isca possibilitando melhores arremessos sem a perda das mesmas, a medida que o pescador enrola a linha elástica em torno da isca a mesma vai ficando amarrada sem a necessidade de um nó para finalizar.</p>",
     "images": [
@@ -3745,7 +3785,7 @@ window.PRODUCTS = [
     "id": 24,
     "slug": "iscador-duplo-branco-ou-cristal",
     "alwaysVisibleImages": ["assets/img/shopify/iscador-preto.png"],
-    "skuVariants": [{"opts": ["Cristal"], "sku": "PA11460"}, {"opts": ["Preto"], "sku": "WPA2679"}],
+    "skuVariants": [{"opts": ["Cristal"], "sku": "PA11460"}, {"opts": ["Preto"], "sku": "WPA2679"}, {"opts": ["Branco"], "sku": "PA10385"}],
     "category": "Acessórios",
     "name": "Iscador Duplo Branco ou Cristal",
     "price": "R$ 14,70",
@@ -3759,6 +3799,10 @@ window.PRODUCTS = [
       [
         "Preto",
         "#111827"
+      ],
+      [
+        "Branco",
+        "#f8fafc"
       ]
     ],
     "description": "<span data-mce-fragment=\"1\">Esse Iscador Duplo produzido e desenhado pela Chumbada, pode ser utilizado tanto para iscar corrupto, quanto para iscar camarão, de forma prática e profissional. </span>",
