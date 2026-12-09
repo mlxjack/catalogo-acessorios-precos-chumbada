@@ -77,13 +77,19 @@ function routeRender() {
     if (product) {
       renderProductDetail(product);
       // Veio de link com variação: mostra primeiro a foto dessa peça (ex.: ferradura.png)
-      if (productMatch[2]) {
+      if (productMatch[2] && !product.variantImageMap) {  // com mapa de fotos a galeria ja mostra a foto da opcao
         const varName = (product.vars || [])[state.selectedVariation[product.id]];
-        const thumb = varName && [...document.querySelectorAll('.thumb-btn[data-type="image"]')]
-          .find(t => {
-            const file = normalizeText(t.dataset.src.split('/').pop().replace(/\.[a-z0-9]+$/, ''));
-            return file && normalizeText(varName[0]).replace(/[^a-z0-9]+/g, '-').split('-').includes(file);
-          });
+        // escolhe a miniatura cujo nome de arquivo tem mais palavras da variação
+        // (ex.: "Somente a Cantoneira - Preto" -> cantoneira_preta.jpg; "preto"/"preta" contam igual)
+        const STOP = ['somente', 'apenas', 'de', 'do', 'da', 'reposicao'];
+        const words = varName ? normalizeText(varName[0]).split(/[^a-z0-9]+/).filter(w => w.length >= 3 && !STOP.includes(w)) : [];
+        const same = (a, b) => a === b || (a.length >= 4 && b.length >= 4 && a.slice(0, 4) === b.slice(0, 4) && Math.abs(a.length - b.length) <= 2);
+        let thumb = null, best = 0;
+        document.querySelectorAll('.thumb-btn[data-type="image"]').forEach(t => {
+          const tokens = normalizeText(t.dataset.src.split('/').pop().replace(/\.[a-z0-9]+$/, '')).split(/[^a-z0-9]+/);
+          const score = words.filter(w => tokens.some(tk => same(w, tk))).length;
+          if (score > best) { best = score; thumb = t; }
+        });
         if (thumb) thumb.click();
       }
       updateSEOMeta(product.name, product.description);
