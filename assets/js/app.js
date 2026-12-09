@@ -63,13 +63,29 @@ function routeRender() {
   }
 
   // Rota do Produto: #/produto/slug-do-produto
-  const productMatch = hash.match(/^#\/produto\/([\w-]+)$/);
+  // Opcional: #/produto/slug~variacao abre já na variação (ex.: ~somente-ferradura, usado pela busca)
+  const productMatch = hash.match(/^#\/produto\/([\w-]+)(?:~([\w-]+))?$/);
 
   if (productMatch) {
     const slug = productMatch[1];
     const product = PRODUCTS.find(p => p.slug === slug);
+    if (product && productMatch[2] && product.vars) {
+      const want = productMatch[2];
+      const idx = product.vars.findIndex(v => normalizeText(v[0]).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') === want);
+      if (idx !== -1) state.selectedVariation[product.id] = idx;
+    }
     if (product) {
       renderProductDetail(product);
+      // Veio de link com variação: mostra primeiro a foto dessa peça (ex.: ferradura.png)
+      if (productMatch[2]) {
+        const varName = (product.vars || [])[state.selectedVariation[product.id]];
+        const thumb = varName && [...document.querySelectorAll('.thumb-btn[data-type="image"]')]
+          .find(t => {
+            const file = normalizeText(t.dataset.src.split('/').pop().replace(/\.[a-z0-9]+$/, ''));
+            return file && normalizeText(varName[0]).replace(/[^a-z0-9]+/g, '-').split('-').includes(file);
+          });
+        if (thumb) thumb.click();
+      }
       updateSEOMeta(product.name, product.description);
     } else {
       // Produto não encontrado -> volta para catálogo
