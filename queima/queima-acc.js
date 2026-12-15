@@ -5,7 +5,6 @@
  */
 (function () {
   var PRICES = {
-    '134110102': [105, 150], // Kit Enrolador - Roxo Metálico
     '410200000003': [21, 30], // Porta Pernadas e Chicotes - Branco
     '410200000004': [21, 30], // Porta Pernadas e Chicotes - Rosa
     '410200000001': [21, 30], // Porta Pernadas e Chicotes - Areia
@@ -54,7 +53,6 @@
     'PA12573': [20.3, 29], // Kit Suporte Para Carretilha e Molinete Individual - Verde
     'PA12572': [20.3, 29], // Kit Suporte Para Carretilha e Molinete Individual - Vermelho
     'PA0017': [1.4, 1.99], // Elastricot - Extra Fino 100m
-    '13410104': [105, 150], // Kit Enrolador - Laranja Metálico
     'PA10238': [1.05, 1.5], // Carretel para Chicotes - Rosa
     'PA10381': [1.05, 1.5], // Carretel para Chicotes - Vermelho
     'PA11297': [1.05, 1.5], // Carretel para Chicotes - Cristal

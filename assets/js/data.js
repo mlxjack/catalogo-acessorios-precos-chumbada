@@ -1441,44 +1441,22 @@ window.PRODUCTS = [
           "Natural"
         ],
         "sku": "'13410101"
-      },
-      {
-        "opts": [
-          "Roxo Metálico"
-        ],
-        "sku": "'134110102"
-      },
-      {
-        "opts": [
-          "Laranja Metálico"
-        ],
-        "sku": "'13410104"
       }
     ],
     "category": "Montagem",
     "name": "Kit Enrolador",
-    "price": "a partir de R$ 135,00",
+    "price": "R$ 135,00",
     "img": "assets/img/shopify/kit-enrolador-natural.png",
     "link": "https://chumbadas.com.br/products/kit-enrolador?utm_source=copyToPasteBoard&utm_medium=product-links&utm_content=web",
     "vars": [
       [
         "Natural",
         "R$ 135,00"
-      ],
-      [
-        "Roxo Metálico",
-        "R$ 150,00"
-      ],
-      [
-        "Laranja Metálico",
-        "R$ 150,00"
       ]
     ],
     "description": "<p>o KIT ENROLADOR é composto por 6 peças em alumínio:</p>\n<p>-Adaptador de mandril eixo 9mm</p>\n<p>-Parafuso especial 150mm</p>\n<p>-Parafuso especial 100mm</p>\n<p>-Calço 35mm</p>\n<p>-Calço Cônico 15mm</p>\n<p>-Trava para carretel 35mm</p>\n<p>O KIT ENROLADOR facilita a troca de linhas, a limpeza de linhas quando existe necessidade e o próprio preenchimento inicial do carretel. O mesmo foi desenvolvido para conseguir trabalhar com a maioria dos carretéis existentes no mercado, foi analisado os carretéis menores e os maiores padrões conforme Norma NBR 5314 ABNT. As distâncias que o KIT permite trabalhar entre as flanges são: distância mínima 10mm e distância máxima 125mm.</p>\n<p>O KIT ENROLADOR deve ser usado com cautela, existe o <a href=\"https://www.youtube.com/watch?v=JDEGXTCaCWc&amp;t=455s\" target=\"_blank\" title=\"Kit Enrolador\" rel=\"noopener noreferrer\">vídeo</a> explicativo mostrando os principais cuidados a serem tomados: O uso do KIT depende de uma parafusadeira, a mesma deve ter freio instantâneo pois assim qualquer problema o usuário solta o dedo e o sistema para de enrolar, controle de torque possibilitando o uso no menos torque possível e regulagem de velocidade instantânea no gatilho.</p>",
     "images": [
-      "assets/img/shopify/kit_enrolador.jpg",
-      "assets/img/shopify/kit-enrolador-natural.png",
-      "assets/img/shopify/kit-enrolador-laranja-metalico.png"
+      "assets/img/shopify/kit-enrolador-natural.png"
     ],
     "video": "https://www.youtube.com/watch?v=JDEGXTCaCWc&t=455s",
     "specs": {
