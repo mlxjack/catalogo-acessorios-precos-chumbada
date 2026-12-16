@@ -1,0 +1,116 @@
+# Chumbada Oficial — Catálogo de Acessórios
+
+> Acessórios de pesca: linhas, alicates, snaps, estojos, suportes de vara, secretárias e muito mais. Catálogo online da Chumbada Oficial, fabricante brasileira de equipamento de pesca. Venda direta da fábrica só para lojistas (atacado, com CNPJ).
+
+Esta é a versão **com preços**: os valores mostrados são de atacado, para lojistas, e podem mudar. O preço que vale é o da loja B2B no momento do pedido.
+
+Todos os catálogos da Chumbada: https://catalogosdeprecos.chumbada.com.br/ (resumo para IA: https://catalogosdeprecos.chumbada.com.br/llms.txt)
+
+## Produtos (82)
+
+O catálogo é uma aplicação em JavaScript; os links abaixo abrem cada produto direto. Cores, SKUs e variações de cada produto estão em https://catalogosdeprecos.chumbada.com.br/search-index.json (campo `k`).
+
+- [Adaptador da Secretária](https://precodosacessorios.chumbada.com.br/#/produto/adaptador-da-secretaria): R$ 19,00
+- [Adaptador de Carretilha Kit com 4](https://precodosacessorios.chumbada.com.br/#/produto/adaptador-de-carretilha-kit-com-4): R$ 19,00
+- [Adaptador de Vara para Suporte de Molinete](https://precodosacessorios.chumbada.com.br/#/produto/adaptador-de-vara-para-suporte-de-molinete): R$ 27,00
+- [Agulha de Tarrafa](https://precodosacessorios.chumbada.com.br/#/produto/agulha-de-tarrafa): a partir de R$ 3,50
+- [Alicate de Pesca](https://precodosacessorios.chumbada.com.br/#/produto/alicate-de-pesca): a partir de R$ 6,90
+- [Amarra Vara Velcro](https://precodosacessorios.chumbada.com.br/#/produto/amarra-vara-velcro): R$ 17,90
+- [Apoio para Barco com Elástico](https://precodosacessorios.chumbada.com.br/#/produto/apoio-para-barco-com-elastico): R$ 19,90
+- [Atrativo Comum](https://precodosacessorios.chumbada.com.br/#/produto/atrativo-comum): R$ 5,80
+- [Atrativo Holográfico](https://precodosacessorios.chumbada.com.br/#/produto/atrativo-holografico): R$ 5,80
+- [Avental Chumbada](https://precodosacessorios.chumbada.com.br/#/produto/avental-chumbada): R$ 31,27
+- [Bastão Luminoso](https://precodosacessorios.chumbada.com.br/#/produto/bastao-luminoso): R$ 1,50
+- [Blusa Corta Vento Comfort](https://precodosacessorios.chumbada.com.br/#/produto/blusa-corta-vento-comfort): R$ 155,00
+- [Blusa Corta Vento Esporte](https://precodosacessorios.chumbada.com.br/#/produto/blusa-corta-vento-esporte): R$ 119,00
+- [Blusa Corta Vento Presa Viva](https://precodosacessorios.chumbada.com.br/#/produto/blusa-corta-vento-presa-viva): R$ 260,00
+- [Boné Chumbada](https://precodosacessorios.chumbada.com.br/#/produto/bone-chumbada): R$ 36,00
+- [Calça Corta Vento Esporte](https://precodosacessorios.chumbada.com.br/#/produto/calca-corta-vento-esporte): R$ 99,90
+- [Calça Elastic Comfort](https://precodosacessorios.chumbada.com.br/#/produto/calca-elastic-comfort): R$ 129,90
+- [Camisa de Pesca](https://precodosacessorios.chumbada.com.br/#/produto/camiseta-de-pesca-masculina): R$ 95,00
+- [Carretel para Chicotes](https://precodosacessorios.chumbada.com.br/#/produto/carretel-para-chicotes): R$ 1,50
+- [Carretel Retangular](https://precodosacessorios.chumbada.com.br/#/produto/carretel-retangular): a partir de R$ 0,49
+- [Chapéu de Palha Chumbada](https://precodosacessorios.chumbada.com.br/#/produto/chapeu-de-palha-chumbada): R$ 43,00
+- [Chicotes Montados (3 unidades)](https://precodosacessorios.chumbada.com.br/#/produto/chicotes-montados-3-unidades): a partir de R$ 28,60
+- [Clip Vara (com fita dupla face)](https://precodosacessorios.chumbada.com.br/#/produto/clip-vara-com-fita-dupla-face): R$ 4,45
+- [Cobrenó P, M e G](https://precodosacessorios.chumbada.com.br/#/produto/cobreno-p-m-e-g): R$ 4,62
+- [Copo Organizador](https://precodosacessorios.chumbada.com.br/#/produto/copo-organizador): a partir de R$ 2,33
+- [Copo para Carretel G](https://precodosacessorios.chumbada.com.br/#/produto/copo-para-carretel-g): R$ 5,00
+- [Dedeira](https://precodosacessorios.chumbada.com.br/#/produto/dedeira-chumbada): R$ 21,45
+- [Destorcedor Triplo](https://precodosacessorios.chumbada.com.br/#/produto/destorcedor-triplo): a partir de R$ 17,18
+- [Destorcedores](https://precodosacessorios.chumbada.com.br/#/produto/destorcedores): a partir de R$ 8,66
+- [Elastricot 150m](https://precodosacessorios.chumbada.com.br/#/produto/elastricot-150m): R$ 2,30
+- [Estilingue](https://precodosacessorios.chumbada.com.br/#/produto/estilingue): R$ 190,00
+- [Imã Fix](https://precodosacessorios.chumbada.com.br/#/produto/ima-fix): R$ 41,40
+- [Iscador Agulhão](https://precodosacessorios.chumbada.com.br/#/produto/iscador-agulhao): R$ 20,00
+- [Iscador Duplo Branco ou Cristal](https://precodosacessorios.chumbada.com.br/#/produto/iscador-duplo-branco-ou-cristal): R$ 14,70
+- [Iscador Preto ou Cristal](https://precodosacessorios.chumbada.com.br/#/produto/iscador-preto-ou-cristal): R$ 12,87
+- [Jaqueta de Pesca](https://precodosacessorios.chumbada.com.br/#/produto/jaqueta-de-pesca): R$ 326,00
+- [Kit Atrativo Cônico 85mm - 5 Filetes com 10 Unidades](https://precodosacessorios.chumbada.com.br/#/produto/kit-atrativo-conico-85mm-5-filetes-com-10-unidades): R$ 13,50
+- [Kit Enrolador](https://precodosacessorios.chumbada.com.br/#/produto/kit-enrolador): R$ 135,00
+- [Kit Suporte Carretilha e Molinete Individual](https://precodosacessorios.chumbada.com.br/#/produto/kit-suporte-carretilha-e-molinete-individual): R$ 29,00
+- [Linha Multi Verax 4X 300m](https://precodosacessorios.chumbada.com.br/#/produto/linha-multi-verax-4x-300m): a partir de R$ 79,91
+- [Micro Snap + Cobre Nó M](https://precodosacessorios.chumbada.com.br/#/produto/micro-snap-cobre-no-m): R$ 4,36
+- [Mini Atrativo Comum](https://precodosacessorios.chumbada.com.br/#/produto/mini-atrativo-comum): R$ 4,90
+- [Mini Atrativo Holográfico](https://precodosacessorios.chumbada.com.br/#/produto/mini-atrativo-holografico): R$ 4,90
+- [Mini Secretária](https://precodosacessorios.chumbada.com.br/#/produto/mini-secretaria): a partir de R$ 3,90
+- [Miçanga de Vidro](https://precodosacessorios.chumbada.com.br/#/produto/micanga-de-vidro): R$ 6,20
+- [Miçangas de Latão (Pacote com 30)](https://precodosacessorios.chumbada.com.br/#/produto/micangas-de-latao-pacote-com-30): R$ 8,50
+- [Nano Pipe Borracha](https://precodosacessorios.chumbada.com.br/#/produto/nano-pipe-borracha): R$ 11,00
+- [Nó de Correr Kit com 4 peças](https://precodosacessorios.chumbada.com.br/#/produto/no-de-correr-kit-com-4-pecas): R$ 8,14
+- [Pincho Jig de Treino](https://precodosacessorios.chumbada.com.br/#/produto/pincho-jig-de-treino): R$ 13,80
+- [Pipa Kit com 2](https://precodosacessorios.chumbada.com.br/#/produto/pipa-kit-com-2): R$ 6,00
+- [Porta Elastricot](https://precodosacessorios.chumbada.com.br/#/produto/porta-elastricot): R$ 6,30
+- [Porta Isca e Chumbada](https://precodosacessorios.chumbada.com.br/#/produto/porta-isca-e-chumbada): R$ 35,00
+- [Porta Pernada Cano](https://precodosacessorios.chumbada.com.br/#/produto/porta-pernada-cano): R$ 11,84
+- [Porta Pernada Compacto](https://precodosacessorios.chumbada.com.br/#/produto/porta-pernada-compacto): a partir de R$ 18,90
+- [Porta Pernada e Chicote](https://precodosacessorios.chumbada.com.br/#/produto/porta-pernada-e-chicote): R$ 30,00
+- [Protetor de Bobina P e G](https://precodosacessorios.chumbada.com.br/#/produto/protetor-de-bobina-p-e-g): R$ 6,49
+- [Resgata Isca](https://precodosacessorios.chumbada.com.br/#/produto/resgata-isca): R$ 59,00
+- [Rotor de Engate Rápido Cabeça de Cobra](https://precodosacessorios.chumbada.com.br/#/produto/rotor-de-engate-rapido-cabeca-de-cobra): R$ 8,10
+- [Rotor de Engate Rápido V](https://precodosacessorios.chumbada.com.br/#/produto/rotor-de-engate-rapido-v): a partir de R$ 10,50
+- [Régua Cantoneira](https://precodosacessorios.chumbada.com.br/#/produto/regua-cantoneira): R$ 16,79
+- [Saca Anzol / Desembuchador](https://precodosacessorios.chumbada.com.br/#/produto/saca-anzol-desembuchador): a partir de R$ 8,40
+- [Saca Anzol de Competição Inox](https://precodosacessorios.chumbada.com.br/#/produto/saca-anzol-de-competicao-inox): R$ 24,00
+- [Secretária Paredão](https://precodosacessorios.chumbada.com.br/#/produto/secretaria-paredao): a partir de R$ 14,90
+- [Snap Double](https://precodosacessorios.chumbada.com.br/#/produto/snap-double): a partir de R$ 5,95
+- [Snap Francês](https://precodosacessorios.chumbada.com.br/#/produto/snap-frances): a partir de R$ 7,75
+- [Snap Gota](https://precodosacessorios.chumbada.com.br/#/produto/snap-gota): a partir de R$ 9,27
+- [Snap Single](https://precodosacessorios.chumbada.com.br/#/produto/snap-single): a partir de R$ 5,95
+- [Snap Universal + Cobre nó G](https://precodosacessorios.chumbada.com.br/#/produto/snap-universal-cobreno-g): R$ 4,39
+- [Stopper Cilíndrico P, M, G](https://precodosacessorios.chumbada.com.br/#/produto/stopper-cilindrico-p-m-g): R$ 8,13
+- [Stopper Oliva P, M, G](https://precodosacessorios.chumbada.com.br/#/produto/stopper-oliva-p-m-g): R$ 8,13
+- [Suporte de Vara de Parede](https://precodosacessorios.chumbada.com.br/#/produto/suporte-de-vara-de-parede): R$ 42,00
+- [Suporte de Vara Premium Completo](https://precodosacessorios.chumbada.com.br/#/produto/suporte-de-vara-premium-completo): R$ 71,00
+- [Suporte de Vara Slim](https://precodosacessorios.chumbada.com.br/#/produto/suporte-de-vara-slim): R$ 16,10
+- [Suporte de Vara Slim em Borracha](https://precodosacessorios.chumbada.com.br/#/produto/suporte-de-vara-slim-em-borracha): R$ 18,88
+- [Suporte Horizontal Completo](https://precodosacessorios.chumbada.com.br/#/produto/suporte-horizontal-completo): R$ 22,20
+- [Suporte para Molinetes](https://precodosacessorios.chumbada.com.br/#/produto/suporte-para-molinetes): R$ 22,00
+- [Tela de Espremer Iscas](https://precodosacessorios.chumbada.com.br/#/produto/tela-de-espremer-iscas): R$ 4,50
+- [Toalha de Mão](https://precodosacessorios.chumbada.com.br/#/produto/toalha-de-mao): R$ 10,75
+- [Tripé para Secretária](https://precodosacessorios.chumbada.com.br/#/produto/tripe-para-secretaria): R$ 179,00
+- [Tubeneck Premium](https://precodosacessorios.chumbada.com.br/#/produto/tubeneck-premium): R$ 59,00
+- [Tubeneck Tradicional](https://precodosacessorios.chumbada.com.br/#/produto/tubeneck-tradicional): R$ 41,00
+- [Varal Chumbada](https://precodosacessorios.chumbada.com.br/#/produto/varal-chumbada): R$ 169,00
+
+## Como comprar
+
+- **Lojistas e distribuidores (atacado):** a venda direta da fábrica é só para empresas, pela loja B2B https://chumbadas.com.br.
+  1. Faça o cadastro da loja com CNPJ em https://chumbadas.com.br/account/register.
+  2. Depois que o cadastro é aprovado, os preços e o botão de compra aparecem na loja.
+  3. Pedido mínimo de R$ 900,00.
+  - Passo a passo: https://chumbadas.com.br/pages/processo-de-compras
+- **Pescador (consumidor final):** compre os produtos oficiais nos marketplaces:
+  - Mercado Livre: https://lista.mercadolivre.com.br/chumbada-oficial
+  - Shopee: https://shopee.com.br/search?keyword=chumbada%20oficial
+- Os catálogos são vitrines: não têm carrinho nem checkout.
+
+## Contato
+
+- WhatsApp comercial: +55 11 94190-0602 (https://wa.me/5511941900602)
+- E-mail: comercial@chumbada.com.br
+- Site institucional: https://chumbada.com.br
+- Instagram: https://www.instagram.com/chumbada_oficial/
+- YouTube: https://www.youtube.com/@CHUMBADAOFICIAL
+
+_Atualizado em 2026-12-09._
